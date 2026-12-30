@@ -3,138 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FaceChance : que révèle ton visage ?</title>
-<meta name="description" content="Scanne ton visage : FaceChance révèle tes numéros de la chance et ta légende. Jeu de divertissement, 18 ans et plus.">
-<meta name="theme-color" content="#0e0820">
-<meta property="og:title" content="FaceChance : que révèle ton visage ?">
-<meta property="og:description" content="Tes numéros de la chance et ta légende, d'après ton visage. Jeu de divertissement, 18 ans et plus.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://fchouille.github.io/facechance-app/">
-<meta property="og:image" content="https://fchouille.github.io/facechance-app/logo.jpg">
-<link rel="icon" href="icone.png">
-<link rel="apple-touch-icon" href="icone.png">
-<style>
-  :root { --night:#0e0820; --gold:#ffd65a; --cream:#fff0b0; --muted:#b9b0d4; }
-  * { box-sizing:border-box; }
-  body { margin:0; min-height:100vh; color:#fff; text-align:center;
-         background:radial-gradient(60rem 40rem at 50% -8rem, #43208a 0%, transparent 70%) no-repeat var(--night);
-         font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:60rem; margin:0 auto; padding:20px 20px 40px; }
-  .logo { width:min(330px,80vw); height:auto; display:block; margin:0 auto;
-          --m:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent),linear-gradient(transparent,#000 10%,#000 90%,transparent);
-          -webkit-mask:var(--m); -webkit-mask-composite:source-in; mask:var(--m); mask-composite:intersect; }
-  h1 { margin:6px 0 8px; color:var(--cream); font-size:clamp(2rem,7vw,3rem); line-height:1.12; text-wrap:balance; }
-  .lead { max-width:32rem; margin:0 auto 20px; text-wrap:balance; }
-  .cta { display:inline-block; padding:16px 30px; border-radius:32px; background:var(--gold); color:var(--night);
-         font-weight:800; font-size:1.12rem; text-decoration:none; box-shadow:0 0 34px #ffd65a66; }
-  .cta:focus-visible { outline:3px solid #fff; outline-offset:4px; }
-  .cta.attente { background:#ffffff1f; color:#fff; box-shadow:none; }
-  .note { color:var(--muted); font-size:.92rem; margin:12px auto 0; max-width:30rem; }
-  .qr { display:none; margin:26px auto 0; width:220px; }
-  .qr div { background:#fff; border-radius:16px; padding:12px; }
-  .qr svg { display:block; width:100%; height:auto; }
-  .qr p { margin:10px 0 0; font-size:.92rem; color:var(--muted); }
-  ul { list-style:none; padding:0; margin:34px auto; display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); }
-  li b { display:block; color:var(--gold); font-size:1.12rem; }
-  .ecrans { display:flex; justify-content:center; gap:16px; }
-  .ecrans img { width:min(260px,44vw); height:auto; border-radius:20px; }
-  footer { margin-top:34px; color:var(--muted); font-size:.86rem; }
-  footer a { color:inherit; }
-  [hidden] { display:none !important; }
-</style>
+<title>FaceChance</title>
+<link rel="canonical" href="https://aicreativerush.com/facechance/">
+<!-- Page déménagée. Ne pas supprimer : FaceChance 1.0.0 et sa fiche App Store utilisent cette adresse. -->
+<script>
+  // Garde ?s=… (réseau d'origine) et choisit la langue du navigateur.
+  const lang = new URLSearchParams(location.search).get("lang") || navigator.language || "fr";
+  location.replace("https://aicreativerush.com" + (lang.toLowerCase().startsWith("fr") ? "/facechance/" : "/en/facechance/") + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://aicreativerush.com/facechance/"></noscript>
+<style>body { font:17px/1.6 system-ui,sans-serif; margin:15vh auto; padding:0 20px; max-width:32rem; text-align:center; }</style>
 </head>
 <body>
-<main>
-  <img class="logo" src="logo.jpg" width="1200" height="696" alt="FaceChance">
-  <h1 data-t="titre">Et toi, que révèle ton visage ?</h1>
-  <p class="lead" data-t="intro">Scanne ton visage : tes numéros de la chance en jaillissent, puis l'appli te raconte ta légende.</p>
-
-  <a class="cta attente" id="bouton">Bientôt sur l'App Store</a>
-  <p class="note" id="note">Pour iPhone. Reviens vite : la sortie approche.</p>
-
-  <div class="qr" id="qr">
-    <div><svg role="img" aria-label="QR code vers l'App Store" viewBox="0 0 124 124" class="segno"><path transform="scale(4)" class="qrline" stroke="#000" d="M1 1.5h7m1 0h1m2 0h2m1 0h1m2 0h3m2 0h7m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m3 0h2m1 0h1m2 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m2 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m5 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m3 0h1m1 0h3m4 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h2m2 0h1m2 0h1m1 0h3m-20 1h1m1 0h2m1 0h3m1 0h1m2 0h1m4 0h2m3 0h1m2 0h1m1 0h2m-27 1h1m2 0h1m1 0h1m3 0h1m2 0h1m4 0h4m1 0h1m3 0h1m-29 1h1m1 0h2m1 0h4m4 0h2m1 0h2m3 0h2m1 0h1m1 0h2m-26 1h2m1 0h1m1 0h1m5 0h1m2 0h1m11 0h1m-28 1h1m2 0h1m1 0h1m1 0h1m7 0h2m5 0h1m1 0h2m-20 1h1m3 0h2m1 0h2m1 0h3m2 0h1m3 0h3m-28 1h3m1 0h2m1 0h2m2 0h2m5 0h1m2 0h1m3 0h3m-29 1h1m1 0h2m1 0h1m2 0h2m5 0h1m2 0h3m3 0h1m2 0h1m-28 1h1m3 0h4m1 0h4m1 0h3m2 0h3m2 0h2m1 0h1m-27 1h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m3 0h1m1 0h1m1 0h3m-28 1h1m3 0h5m4 0h3m1 0h1m2 0h2m2 0h1m1 0h1m-23 1h2m1 0h3m3 0h2m1 0h3m4 0h1m2 0h1m-26 1h1m1 0h1m2 0h1m3 0h5m2 0h10m-19 1h1m1 0h1m1 0h1m4 0h2m1 0h1m3 0h5m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h1m1 0h5m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-28 1h1m1 0h3m1 0h1m2 0h1m1 0h1m4 0h2m2 0h5m1 0h1m-27 1h1m1 0h3m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m2 0h2m2 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m4 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h2m1 0h3m1 0h1m-28 1h7m1 0h1m2 0h4m1 0h1m2 0h2m2 0h1m3 0h1"/></svg></div>
-    <p data-t="code">Scanne ce code avec ton iPhone</p>
-  </div>
-
-  <ul>
-    <li data-t="numeros"><b>Tes numéros de la chance</b>Ils sortent de tes yeux et de ta bouche, juste pour s'amuser.</li>
-    <li data-t="legende"><b>Ta légende</b>Un portrait imaginaire, comme «&nbsp;L'Étoile légère&nbsp;» ou «&nbsp;La Comète légère&nbsp;».</li>
-    <li data-t="photo"><b>Aucune photo envoyée</b>Ton visage est analysé sur ton téléphone, et nulle part ailleurs.</li>
-  </ul>
-
-  <div class="ecrans">
-    <img src="scan.jpg" width="600" height="1304" alt="Écran de scan du visage (visage généré par IA)" loading="lazy">
-    <img src="lecture.jpg" width="600" height="1304" alt="Écran de lecture du visage" loading="lazy">
-  </div>
-
-  <footer>
-    <p data-t="mention">Jeu de divertissement réservé aux 18 ans et plus. FaceChance ne prédit rien et n'améliore pas les chances de gagner.
-       Téléchargement gratuit, achats intégrés.</p>
-    <p data-t="aide">Jouer comporte des risques. Aide : joueurs-info-service.fr, 09 74 75 13 13 (appel non surtaxé).</p>
-    <p><a href="https://fchouille.github.io/facechance-privacy/" data-t="confidentialite">Confidentialité</a> ·
-       <a href="https://fchouille.github.io/facechance-privacy/support/" data-t="assistance">Assistance</a></p>
-  </footer>
-</main>
-<script>
-  // Passer à true le jour de la sortie (rien d'autre à changer).
-  const EN_LIGNE = false;
-  // Numéro de fournisseur des liens de campagne (App Store Connect > Analyses > Campagnes), une fois l'app publiée.
-  const FOURNISSEUR = "";
-  const STORE = "https://apps.apple.com/app/id6849939252";
-
-  const params = new URLSearchParams(location.search);
-
-  // Français pour les navigateurs en français, anglais pour les autres (?lang=fr ou ?lang=en pour forcer).
-  const fr = (params.get("lang") || navigator.language || "fr").toLowerCase().startsWith("fr");
-  const T = fr ? {
-    bientot: "Bientôt sur l'App Store", patience: "Pour iPhone. Reviens vite : la sortie approche.",
-    ouvrir: "Ouvrir dans l'App Store", bloque: "Rien ne s'ouvre ? Touche le menu ••• puis «\u00a0Ouvrir dans le navigateur\u00a0».",
-    ordi: "Pour iPhone, 18 ans et plus.", iphone: "Disponible sur iPhone", android: "La version Android n'est pas encore sortie.",
-  } : {
-    bientot: "Coming soon to the App Store", patience: "For iPhone. Check back soon.",
-    ouvrir: "Open in the App Store", bloque: "Nothing opens? Tap the ••• menu, then “Open in browser”.",
-    ordi: "For iPhone, ages 18 and up.", iphone: "Available on iPhone", android: "The Android version isn't out yet.",
-  };
-  if (!fr) {
-    const en = {
-      titre: "What does your face reveal?",
-      intro: "Scan your face: your lucky numbers burst out of it, then the app tells your legend.",
-      code: "Scan this code with your iPhone",
-      numeros: "<b>Your lucky numbers</b>They pop out of your eyes and mouth, just for fun.",
-      legende: "<b>Your legend</b>An imaginary portrait of you, written in smoke.",
-      photo: "<b>No photo sent</b>Your face is analyzed on your phone, and nowhere else.",
-      mention: "Entertainment game for ages 18 and up. FaceChance predicts nothing and does not improve your odds of winning. Free download, in-app purchases.",
-      aide: "Gambling involves risk. US help line: 1-800-GAMBLER.",
-      confidentialite: "Privacy", assistance: "Support",
-    };
-    document.documentElement.lang = "en";
-    document.title = "FaceChance: what does your face reveal?";
-    for (const el of document.querySelectorAll("[data-t]")) el.innerHTML = en[el.dataset.t];
-    document.querySelector('img[src="scan.jpg"]').src = "scan-en.jpg";
-    document.querySelector('img[src="lecture.jpg"]').src = "lecture-en.jpg";
-  }
-  const bouton = document.getElementById("bouton"), note = document.getElementById("note");
-  bouton.textContent = T.bientot;
-  note.textContent = T.patience;
-  // Aperçu avant la sortie : ajouter ?apercu à l'adresse, sur ordinateur, en ouvrant le fichier.
-  const ouvert = EN_LIGNE || (location.protocol === "file:" && params.has("apercu"));
-  if (ouvert) {
-    const mobile = /iPhone|iPod|Android/i.test(navigator.userAgent);
-    const android = /Android/i.test(navigator.userAgent);
-    if (android) {
-      bouton.textContent = T.iphone;
-      note.textContent = T.android;
-    } else {
-      // ?s=tiktok, instagram, youtube ou partage : le réseau d'origine, transmis aux statistiques d'Apple.
-      const source = ["tiktok", "instagram", "youtube", "partage"].find((s) => s === params.get("s"));
-      bouton.href = STORE + (FOURNISSEUR && source ? `?pt=${FOURNISSEUR}&ct=${source}&mt=8` : "");
-      bouton.classList.remove("attente");
-      bouton.textContent = T.ouvrir;
-      note.textContent = mobile ? T.bloque : T.ordi;
-      if (!mobile) document.getElementById("qr").style.display = "block";
-    }
-  }
-</script>
+<p>Cette page a déménagé : <a href="https://aicreativerush.com/facechance/">FaceChance</a></p>
+<p lang="en">This page has moved: <a href="https://aicreativerush.com/en/facechance/">English version</a></p>
 </body>
 </html>
